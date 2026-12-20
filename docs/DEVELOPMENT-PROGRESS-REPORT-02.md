@@ -244,7 +244,7 @@ The `LoginPage` class was updated to extend `BasePage`.
 
 This introduces a basic inheritance structure in which common browser interaction methods can be reused by other page objects.
 
-**Validation status:** The implementation was prepared. TypeScript and Playwright test execution after this change still need to be confirmed.
+**Validation status:** Successfully validated. TypeScript type checking completed without errors, and all 15 login test executions passed across three browser projects.
 
 ## 10. Technical Concepts Practised
 
@@ -277,8 +277,8 @@ The session involved practical implementation of:
 - [x] Run the login test suite across three browsers.
 - [x] Record 15 passing test executions.
 - [x] Introduce BasePage implementation.
-- [ ] Confirm BasePage type checking and test execution.
-- [ ] Commit and push the final session changes to GitHub.
+- [x] Confirm BasePage type checking and test execution.
+- [x] Commit and push the final session changes to GitHub.
 
 ## 12. Outstanding Work
 
