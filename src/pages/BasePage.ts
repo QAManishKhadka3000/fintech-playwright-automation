@@ -1,3 +1,4 @@
+
 import { Page, Locator } from '@playwright/test';
 
 export class BasePage {
@@ -20,10 +21,10 @@ export class BasePage {
   }
 
   async getElementText(locator: Locator): Promise<string | null> {
-    return await locator.textContent();
+    return locator.textContent();
   }
 
   async isElementVisible(locator: Locator): Promise<boolean> {
-    return await locator.isVisible();
+    return locator.isVisible();
   }
 }

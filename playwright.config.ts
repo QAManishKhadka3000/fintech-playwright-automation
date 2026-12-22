@@ -27,6 +27,7 @@ export default defineConfig({
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
   baseURL: process.env.UI_BASE_URL,
+  screenshot: 'only-on-failure',
   trace: 'on-first-retry',
 },
 
